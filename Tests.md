@@ -2,7 +2,7 @@ Tests are located in the `test` directory.
 
 The tests are built using the `testmycode.pro` file.
 
-To get the tests working in QtCreator you must define the additional arguments to `qmake` as following:
+To get the tests working in QtCreator you must define the additional arguments to `qmake` as follows:
 
 1. Choose the "Projects" section.
 2. Choose the "Build" option.
