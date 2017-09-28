@@ -1,5 +1,3 @@
-# How to use signal-slot on .ui files
-
 1. First open the .ui file you wish to edit by selecting the file from the menu.
 
 ![Open the file](https://raw.githubusercontent.com/TestMyQt/Qt-CreatorTMC/UI/documentation/images/openfile.png)
