@@ -1,13 +1,17 @@
 See also documentation on [QT-CreatorTMC README.md](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/README.md)
 ___
-### Testing
+## Testing
 [Configuring tests](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Configuring-tests)
 
-### Investigating tmc-langs
+## Investigating tmc-langs
 [Setting up the TMC CLI JAR](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Setting-up-the-TMC-CLI-JAR)  
 [A basic example of running tests (and fixing a typo)](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/A-basic-example-of-running-tests-(and-fixing-a-typo))  
 [Generating ad hoc diagnostic output with Logger](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Generating-ad-hoc-diagnostic-output-with-Logger)
 
-### Workflow
+## tmc-langs qmake plugin
+
+[Test case directory structure in tmc-langs](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Test-case-directory-structure-in-tmc-langs)
+
+## Workflow
 
 [Git usage](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Git-usage)
