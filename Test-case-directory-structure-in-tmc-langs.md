@@ -1,8 +1,10 @@
+Until completed as a feature and merged with master, work in progress can be found in the forked [TestMyQT/tmc-langs](https://github.com/TestMyQt/tmc-langs) project under the branch [template_folder_structure](https://github.com/TestMyQt/tmc-langs/tree/template_folder_structure).
+
 Test cases are located in the `tmc-langs` project.
 
 Test case project structure follows our proposed structure for testing projects using the tmc-plugin.
 
-Directory path for test cases is `tmc-langs/tmc-langs-qmake/src/test/resources`.
+Directory path for test cases is [tmc-langs/tmc-langs-qmake/src/test/resources](https://github.com/TestMyQt/tmc-langs/tree/template_folder_structure/tmc-langs-qmake/src/test/resources).
 
 For each test case there exists a subdirectory where said test case is located.
 
