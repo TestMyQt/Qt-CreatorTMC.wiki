@@ -15,3 +15,6 @@ ___
 ## Workflow
 
 [Git usage](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Git-usage)
+
+## Server communication
+[TmcClient](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/TmcClient-class)
