@@ -8,6 +8,6 @@ The plan is to use this class for all communication with TMC server, such as get
 ## Authentication
 The way the Oauth2 authentication works in this case, is that we make a POST request to the server with client_id, client_secert (which are static for the application), username/password and grant_type (to indicate we are authenticating with a password). If the login information is correct, the server responds with a JSON that has our access token, which is then used in further communication with the server.
 
-TODO We might want to implenet functionality to get the client_id and client_secert from the server, instead of having them hard coded.
-
-TODO Saving the user's login details for further sessions.
+### TODO 
+*  We might want to implenet functionality to get the client_id and client_secert from the server, instead of having them hard coded.
+* Saving the user's login details for further sessions.
