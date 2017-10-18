@@ -4,7 +4,7 @@ Test cases are located in the `tmc-langs` project.
 
 Directory path for test cases is [tmc-langs/tmc-langs-qmake/src/test/resources](https://github.com/TestMyQt/tmc-langs/tree/template_folder_structure/tmc-langs-qmake/src/test/resources).
 
-###Test case directory structure and library file naming policy
+### Test case directory structure and library file naming policy
 
 For each test case there exists a subdirectory where the relevant test case project file is located. In addition to the project file, each test case directory also contains the following subdirectories: 
 
