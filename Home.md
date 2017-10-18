@@ -15,7 +15,7 @@ ___
 
 ## tmc-langs qmake plugin
 
-[Test case directory and project structure in tmc-langs](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Test-case-directory-structure-in-tmc-langs)
+[Test case directory and project structure in tmc-langs](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Test-case-directory-and-project-structure-in-tmc-langs)
 
 ## Server communication
 [TmcClient](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/TmcClient-class)
