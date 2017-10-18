@@ -28,4 +28,6 @@ Test case project structure follows our proposed structure for testing projects 
 
 `failing_compile_single_lib_compiling` - build failing with one library included in the project, said library compiling as intended
 
-**TODO:** Add documentation for project structure and test case subdirectory structure
+__
+
+**TODO:** Add documentation for project structure and test case subdirectory structure. Once the qmake support branch is merged with the original tmc-langs repo, include test case directory links for each test case in the repo to the description of the test case.
