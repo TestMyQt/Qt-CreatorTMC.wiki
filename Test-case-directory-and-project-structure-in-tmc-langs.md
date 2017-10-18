@@ -23,3 +23,5 @@ For each test case there exists a subdirectory where said test case is located.
 `failing_single_lib_not_compiling` - build failing with one library included in the project, said library failing to compile
 
 `failing_compile_single_lib_compiling` - build failing with one library included in the project, said library compiling as intended
+
+**TODO:** Add documentation for project structure and test case subdirectory structure
