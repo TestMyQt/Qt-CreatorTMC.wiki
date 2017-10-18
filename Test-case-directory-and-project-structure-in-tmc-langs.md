@@ -41,7 +41,11 @@ Test case project structure follows our proposed structure for testing projects 
 ![Showcasing structure of multiple libraries in a project](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/project_view_showcasing_multiple_libs.png)
 
 
+***
 
-__
 
-**TODO:** Add documentation for project structure and test case subdirectory structure. Once the qmake support branch is merged with the original tmc-langs repo, include test case directory links for each test case in the repo to the description of the test case. If possible, add one more test case for simple testing of a simple user interface element.
+**TODO:** 
+
+Once the qmake support branch is merged with the original tmc-langs repo, include test case directory links for each test case in the repo to the description of the test case. 
+
+If there is time/BONUS LEVEL: add one more test case for simple testing of a simple user interface element.
