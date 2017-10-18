@@ -4,6 +4,8 @@ Test cases are located in the `tmc-langs` project.
 
 Directory path for test cases is [tmc-langs/tmc-langs-qmake/src/test/resources](https://github.com/TestMyQt/tmc-langs/tree/template_folder_structure/tmc-langs-qmake/src/test/resources).
 
+###Test case directory structure and library file naming policy
+
 For each test case there exists a subdirectory where the relevant test case project file is located. In addition to the project file, each test case directory also contains the following subdirectories: 
 
 `test case app` contains the test case project file and relevant source and header files.
@@ -12,7 +14,7 @@ For each test case there exists a subdirectory where the relevant test case proj
 
 Test case project structure follows our proposed structure for testing projects using the tmc-plugin.
 
-### Test cases included so far are:
+### Test cases:
 
 `passing_nolib` - tests passing with no library included in the project
 
@@ -28,6 +30,8 @@ Test case project structure follows our proposed structure for testing projects 
 
 `failing_compile_single_lib_compiling` - build failing with one library included in the project, said library compiling as intended
 
+###Test case project structure within Qt Creator
+
 __
 
-**TODO:** Add documentation for project structure and test case subdirectory structure. Once the qmake support branch is merged with the original tmc-langs repo, include test case directory links for each test case in the repo to the description of the test case.
+**TODO:** Add documentation for project structure and test case subdirectory structure. Once the qmake support branch is merged with the original tmc-langs repo, include test case directory links for each test case in the repo to the description of the test case. If possible, add one more test case for simple testing of a simple user interface element.
