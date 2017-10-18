@@ -32,6 +32,16 @@ Test case project structure follows our proposed structure for testing projects 
 
 ### Test case project structure within Qt Creator
 
+![Project view of test cases](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/project_view_1.png)
+
+![Project with library fully expanded](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/project_view_lib_project_fully_collapsed.png)
+
+![Project without library fully expanded](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/project_view_nolib_project_fully_collapsed.png)
+
+![Showcasing structure of multiple libraries in a project](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/project_view_showcasing_multiple_libs.png)
+
+
+
 __
 
 **TODO:** Add documentation for project structure and test case subdirectory structure. Once the qmake support branch is merged with the original tmc-langs repo, include test case directory links for each test case in the repo to the description of the test case. If possible, add one more test case for simple testing of a simple user interface element.
