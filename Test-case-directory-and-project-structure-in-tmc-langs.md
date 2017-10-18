@@ -30,7 +30,7 @@ Test case project structure follows our proposed structure for testing projects 
 
 `failing_compile_single_lib_compiling` - build failing with one library included in the project, said library compiling as intended
 
-###Test case project structure within Qt Creator
+### Test case project structure within Qt Creator
 
 __
 
