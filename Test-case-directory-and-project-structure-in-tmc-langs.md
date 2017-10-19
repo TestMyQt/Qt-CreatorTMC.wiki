@@ -20,8 +20,6 @@ Please consider that there is a slight issue regarding directories when building
 
 Your libraries should now compile under correct directories when using Windows.
 
-Test case project structure follows our proposed structure for testing projects using the tmc-plugin.
-
 ### Test cases:
 
 `passing_nolib` - tests passing with no library included in the project
@@ -39,6 +37,12 @@ Test case project structure follows our proposed structure for testing projects 
 `failing_compile_single_lib_compiling` - build failing with one library included in the project, said library compiling as intended
 
 ### Test case project structure within Qt Creator
+
+Test case project structure follows our proposed structure for testing projects using the tmc-plugin.
+
+The top level `.pro` file for the project defines the project to be using the `SUBDIRS` template. It also defines the location of the app, libraries and test runner and their corresponding dependencies.
+
+The app, libraries and test runner all have their own corresponding headers, sources and `.pro` files.
 
 ![Project view of test cases](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/project_view_1.png)
 
