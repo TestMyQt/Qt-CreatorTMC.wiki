@@ -12,6 +12,14 @@ For each test case there exists a subdirectory where the relevant test case proj
 `test_case_test_runner` contains the test runner project file and relevant source and header files.
 `test_case_libs` contains the library project file and relevant source and header files. This directory is only included for projects that make use of libraries. It is worth noting that in the test case of multiple libraries, each library is contained in it's own subdirectory, following a naming scheme of `test_case_lib`, `test_case_lib2` and so on. The project, source and header file names for each library will reflect the name of the library directory to avoid confusion regarding library files.
 
+Please consider that there is a slight issue regarding directories when building and linking libraries in Windows. To resolve, please take the following steps:
+
+1. Having opened your desired project, click on the `Projects` button in the side pane.
+2. Click on the `Details` option under the `Build Steps` element
+3. Under `Additional arguments`, please add the line `"CONFIG -= debug_and_release debug_and_release_target"`
+
+Your libraries should now compile under correct directories when using Windows.
+
 Test case project structure follows our proposed structure for testing projects using the tmc-plugin.
 
 ### Test cases:
