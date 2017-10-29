@@ -16,23 +16,23 @@ For each test case there exists a subdirectory where the relevant test case proj
 
 `passing_nolib` - tests passing with no library included in the project
 
-`passing_nolib_same_point` - as above with the addition of multiple (two) tests for function two*
+`passing_nolib_same_point` - as above with the addition of multiple tests for function two*
 
 `passing_single_lib` - tests passing with one library included in the project
 
-`passing_single_lib_same_point` - as above with the addition of multiple (two) tests for function two*
+`passing_single_lib_same_point` - as above with the addition of multiple tests for function two*
 
 `passing_multiple_lib` - tests passing with multiple libraries included in the project
 
-`passing_multiple_lib_same_point` - as above with the addition of multiple (two) tests for function two*
+`passing_multiple_lib_same_point` - as above with the addition of multiple tests for function two*
 
 `failing_nolib` - tests failing with no library included in the project
 
-`failing_nolib_same_point` - as above with the addition of multiple (two) tests for function two*
+`failing_nolib_same_point` - as above with the addition of multiple tests for function two*
 
 `failing_single_lib` - tests failing with one library included in the project
 
-`failing_single_lib_same_point` - as above with the addition of multiple (two) tests for function two*
+`failing_single_lib_same_point` - as above with the addition of multiple tests for function two*
 
 `failing_single_lib_not_compiling` - build failing with one library included in the project, said library failing to compile
 
