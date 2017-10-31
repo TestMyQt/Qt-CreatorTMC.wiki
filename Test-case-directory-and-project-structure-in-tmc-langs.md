@@ -50,21 +50,25 @@ The app, libraries and test runner all have their own corresponding headers, sou
 
 ### Resolving library linking issues for Windows
 
-In the top level `.pro` file the `CONFIG` variable options `debug_and_release` and `debug_and_release_target` are set as disabled for Windows. For creating your own projects, please add the following snippet into the beginning of your top level `.pro` file:
+For Windows, the `qmake` `debug_and_release` and `debug_and_release_target` `CONFIG` variable options are enabled by default, resulting in libraries linking incorrectly when compiling as well as directory clutter for our subdirectories. To avoid this, we will always disable these options in each respective `.pro file with the following code:
 
     win32 {
         CONFIG -= debug_and_release debug_and_release_target
     }
 
+When present in the `test_case_lib` `.pro` file, disabling these `CONFIG` variable options will allow libraries to be correctly linked when building projects using Windows. Building with these options enabled will always result in the compile failing.
+
+When present in the `test_case_app` and `test_case_test_runner` `.pro` files, we prevent redundant directories from spawning in the respective build folders. 
+
 [This is at the time of writing mandatory for projects with libraries to compile correctly for Windows users.](https://bugreports.qt.io/browse/QTCREATORBUG-13807)
 
-If for some reason you would need to resolve the aforementioned library linking issues in Windows manually, please take the following steps:
+If for some reason you would need to resolve the aforementioned issues manually, please take the following steps:
 
 1. Having opened your desired project, click on the `Projects` button in the side pane.
 2. Click on the `Details` option under the `Build Steps` element
 3. Under `Additional arguments`, please add the line `"CONFIG -= debug_and_release debug_and_release_target"`
 
-Your libraries should now compile under correct directories when using Windows.
+Your libraries should now compile under correct directories when using Windows. This setting is stored in your project `.user` file.
 
 ### Image overview of project structure in Qt Creator
 
