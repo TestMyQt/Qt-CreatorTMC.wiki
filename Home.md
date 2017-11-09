@@ -23,9 +23,9 @@ ___
 ## User Interface
 [How to use signal slot on .ui files](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/How-to-use-signal-slot-on-.ui-files)
 
-## Class Summaries
-The items in this section serve as a short introduction to the purpose and operation of the classes. If needed, more comprehensive (and perhaps more formally presented) documentation on the classes should be provided in another section.   
+## Class summaries
+The items in this section serve as a short introduction to the purpose and operation of the key classes of the QtCreatorTMC plugin project. Whenever needed, more comprehensive (and perhaps more formally presented) documentation on the classes should be provided elsewhere.
 
 [DownloadPanel](https://www.example.com/)  
 [Exercise](https://www.example.com/)  
-[TestMyCode](https://www.example.com/)  
+[TestMyCode](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Class-summary:-TestMyCode)  
