@@ -26,6 +26,6 @@ ___
 ## Class summaries
 The items in this section serve as a short introduction to the purpose and operation of the key classes of the QtCreatorTMC plugin project. Whenever needed, more comprehensive (and perhaps more formally presented) documentation on the classes should be provided elsewhere.
 
-[DownloadPanel](https://www.example.com/)  
+[DownloadPanel](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Class-summary:-DownloadPanel)  
 [Exercise](https://www.example.com/)  
 [TestMyCode](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Class-summary:-TestMyCode)  
