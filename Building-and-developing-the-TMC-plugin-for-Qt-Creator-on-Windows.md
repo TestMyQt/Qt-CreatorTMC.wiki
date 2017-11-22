@@ -12,8 +12,8 @@ To set up your development environment, you will need to set up the following:
     * As a result you will have installed a C++ compiler (MingW) and Qt when installing the CE
 * Download and compile Qt Creator from GitHub (master or latest version)
 	
-Please note that we will refer to Qt Creator Community Edition as Qt Creator CE and the
-Qt Creator you compiled as Qt Creator SA to avoid confusion between the two.
+Please note that we will refer to Qt Creator Community Edition as _Qt Creator CE_ and the
+Qt Creator you compiled as _Qt Creator SA_ to avoid confusion between the two.
 
 The README instructs you to download and build Qt and MingW separately. 
 This is not required if you download and install the Qt Creator CE.
