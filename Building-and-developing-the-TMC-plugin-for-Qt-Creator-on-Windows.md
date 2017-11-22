@@ -3,7 +3,7 @@
 ### Setting up your development environment.
 
 Please refer to the instructions for Compiling Qt and Qt Creator on Windows at
-the [Qt Creator GitHub README] (https://github.com/qt-creator/qt-creator/blob/master/README.md).
+the [Qt Creator GitHub README](https://github.com/qt-creator/qt-creator/blob/master/README.md).
 
 To set up your development environment, you will need to set up the following:
 
