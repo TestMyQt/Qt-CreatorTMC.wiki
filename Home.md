@@ -5,6 +5,10 @@ ___
 
 [Git usage](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Git-usage)
 
+## Development and installation
+
+[Building and developing the Qt TMC plugin on Windows](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Building-and-developing-the-TMC-plugin-for-Qt-Creator-on-Windows)
+
 ## Testing
 [Configuring tests](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Configuring-tests)
 
