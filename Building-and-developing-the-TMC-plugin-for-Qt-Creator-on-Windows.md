@@ -1,6 +1,6 @@
-## Building and developing the TMC plugin for Qt Creator for Windows.
+## Building and developing the TMC plugin for Qt Creator for Windows
 
-### Setting up your development environment.
+### Setting up your development environment
 
 Please refer to the instructions for Compiling Qt and Qt Creator on Windows at
 the [Qt Creator GitHub README](https://github.com/qt-creator/qt-creator/blob/master/README.md).
@@ -34,7 +34,7 @@ the correct environment variables set for running Qt Creator. We will refer to t
 	set QTC_SOURCE= <path_to_Qt_Creator_SA>
 	<path_to_Qt_Creator_CE>
 	
-Here is an example of what your qtvars.bat file should look like:
+Here is an example of what your `qtvars.bat` file should look like:
 
 	set PATH=C:\Qt\5.9.1\mingw53_32\bin;C:\Qt\Tools\mingw530_32\bin;D:\qtcreator\qt-creator\creator\bin;%PATH%
 	set QMAKESPEC=win32-g++
