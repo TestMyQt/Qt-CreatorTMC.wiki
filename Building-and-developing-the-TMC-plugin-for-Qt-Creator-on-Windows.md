@@ -67,7 +67,7 @@ To include TMC-cli, please add the following line to your `qtvars.bat` file:
 
 	set TMC_CLI=<path_to_tmc_cli>/<filename_of_tmc_cli>.jar
 	
-Here is an example of what your qtvars.bat file should now look like: 
+Here is an example of what your `qtvars.bat` file should now look like: 
 	
 	set PATH=C:\Qt\5.9.1\mingw53_32\bin;C:\Qt\Tools\mingw530_32\bin;D:\qtcreator\qt-creator\creator\bin;%PATH%
 	set QMAKESPEC=win32-g++
