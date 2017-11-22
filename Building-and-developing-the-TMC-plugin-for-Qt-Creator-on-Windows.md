@@ -1,5 +1,3 @@
-## Building and developing the TMC plugin for Qt Creator for Windows
-
 ### Setting up your development environment
 
 Please refer to the instructions for Compiling Qt and Qt Creator on Windows at
