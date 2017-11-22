@@ -42,7 +42,7 @@ Here is an example of what your `qtvars.bat` file should look like:
 	set QTC_SOURCE=D:/qtcreator/qt-creator_SA
 	D:/qtcreator/qt-creator/bin/qtcreator
 
-You will use the ´qtvars.bat` file to start your development environment IDE.
+You will use the `qtvars.bat` file to start your development environment IDE.
 
 Please take note that the QTC_SOURCE variable needs to be referring to a directory where the source code for Qt Creator can be found.
 
