@@ -1,6 +1,6 @@
-Tests are located in the `test` directory.
+Tests have been written for class `TmcClient` located in `lib/tmcclient/test` directory.
 
-The tests are built using the `testmycode.pro` file.
+The tests are triggered with the additional `test` conditional argument in the `testmycode.pro` file.
 
 To get the tests working in QtCreator you must define the additional arguments to `qmake` as follows:
 
