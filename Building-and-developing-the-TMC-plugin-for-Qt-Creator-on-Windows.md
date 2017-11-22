@@ -44,13 +44,13 @@ Here is an example of what your `qtvars.bat` file should look like:
 
 You will use the `qtvars.bat` file to start your development environment IDE.
 
-Please take note that the QTC_SOURCE variable needs to be referring to a directory where the source code for Qt Creator can be found.
+Please take note that the `QTC_SOURCE` variable needs to be referring to a directory where the source code for Qt Creator can be found.
 
 ### Building the plugin for Windows
 
 To build the TMC plugin, please open the TMC plugin project in your development environment.
 Select whether you want to build the "Release" or "Debug" version of the plugin.
-After building, your `.dll` file will be located in the plugin directory under your specified QTC_BUILD directory 
+After building, your `.dll` file will be located in the plugin directory under your specified `QTC_BUILD` directory 
 (for example `D:/qtcreator/qt-creator_SA/lib/qtcreator/plugins`) under the name `TestMyCode4.dll` if built as "Release"  and `TestMyCode4d.dll` if built as "Debug".
 
 ### Running the TMC plugin for Qt Creator on Windows using TMC-cli
