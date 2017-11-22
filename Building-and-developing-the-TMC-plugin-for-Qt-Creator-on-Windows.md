@@ -26,7 +26,7 @@ The Qt Creator CE IDE will be your development environment IDE.
 The Qt Creator SA IDE will be your deployment/target IDE.
 
 As instructed in the Qt Creator README, for convenience it is recommended to create a shell prompt with
-the correct environment variables set for running Qt Creator. We will refer to this file as the qtvars.bat file.
+the correct environment variables set for running Qt Creator. We will refer to this file as the `qtvars.bat` file.
 
 	set PATH= <path_to_qt>\bin; <path_to_mingw>\bin; <working_directory>\creator\bin;%PATH%
 	set QMAKESPEC=win32-g++
@@ -44,17 +44,18 @@ Here is an example of what your qtvars.bat file should look like:
 
 ### Building the plugin for Windows
 
-To build the TMC plugin, please open the TMC plugin project, select whether you want to build the "Release" or "Debug" version.
-Your .dll file will be located in the plugin directory under your specified QTC_BUILD directory 
-(for example `D:/qtcreator/qt-creator_SA/lib/qtcreator/plugins`) under the name `TestMyCode4.dll` for "Release" build and `TestMyCode4d.dll` for "Debug" build.
+To build the TMC plugin, please open the TMC plugin project in your development environment.
+Select whether you want to build the "Release" or "Debug" version of the plugin.
+After building, your `.dll` file will be located in the plugin directory under your specified QTC_BUILD directory 
+(for example `D:/qtcreator/qt-creator_SA/lib/qtcreator/plugins`) under the name `TestMyCode4.dll` if built as "Release"  and `TestMyCode4d.dll` if built as "Debug".
 
 ### Running the TMC plugin for Qt Creator on Windows using TMC-cli
 
 Prerequisites for running the TMC plugin are:
 
-1. User has the `Java JRE` installed and set the environment variables required for running the command `java` in PowerShell/Command Prompt.
+1. User has the Java JRE installed and set the environment variables required for running the command `java` in PowerShell/Command Prompt.
 2. User has the executable `tmc-langs-cli` `.jar` file from the tmc-langs repository (for example, `tmc-langs-cli-0.7.7-SNAPSHOT.jar` or newer) located on their hard drive.
-3. User has the Qt Creator IDE installed.
+3. User has the Qt Creator IDE installed/set up deployment/target IDE.
 
 As of writing, local TMC-testing is done using TMC-cli. We are exploring the option of handling the local testing using the Qt Creator plugin `autotest` instead of TMC-cli in future iterations.
 
