@@ -34,7 +34,7 @@ the correct environment variables set for running Qt Creator. We will refer to t
 	
 Here is an example of what your `qtvars.bat` file should look like:
 
-	set PATH=C:\Qt\5.9.1\mingw53_32\bin;C:\Qt\Tools\mingw530_32\bin;D:\qtcreator\qt-creator\creator\bin;%PATH%
+	set PATH=C:\Qt\5.9.1\mingw53_32\bin;C:\Qt\Tools\mingw530_32\bin;D:\qtcreator\qt-creator\bin;%PATH%
 	set QMAKESPEC=win32-g++
 	set QTC_BUILD=D:/qtcreator/qt-creator_SA
 	set QTC_SOURCE=D:/qtcreator/qt-creator_SA
