@@ -8,7 +8,7 @@ Directory path for test cases is [tmc-langs/tmc-langs-qmake/src/test/resources](
 
 For each test case there exists a subdirectory where the relevant test case project file is located. In addition to the project file, each test case directory also contains the following subdirectories: 
 
-`test case app` contains the test case project file and relevant source and header files.
+`src` contains the test case project file and relevant source and header files.
 `test_case_test_runner` contains the test runner project file and relevant source and header files.
 `test_case_libs` contains the library project file and relevant source and header files. This directory is only included for projects that make use of libraries. It is worth noting that in the test case of multiple libraries, each library is contained in it's own subdirectory, following a naming scheme of `test_case_lib`, `test_case_lib2` and so on. The project, source and header file names for each library will reflect the name of the library directory to avoid confusion regarding library files.
 
@@ -58,7 +58,7 @@ For Windows, the `qmake` `debug_and_release` and `debug_and_release_target` `CON
 
 When present in the `test_case_lib` `.pro` file, disabling these `CONFIG` variable options will allow libraries to be correctly linked when building projects using Windows. Building with these options enabled will always result in the compile failing.
 
-When present in the `test_case_app` and `test_case_test_runner` `.pro` files, we prevent redundant directories from spawning in the respective build folders. 
+When present in the `src` and `test_case_test_runner` `.pro` files, we prevent redundant directories from spawning in the respective build folders. 
 
 [This is at the time of writing mandatory for projects with libraries to compile correctly for Windows users.](https://bugreports.qt.io/browse/QTCREATORBUG-13807)
 
@@ -71,6 +71,8 @@ If for some reason you would need to resolve the aforementioned issues manually,
 Your libraries should now compile under correct directories when using Windows. This setting is stored in your project `.user` file.
 
 ### Image overview of project structure in Qt Creator
+
+**NB: `test_case_app` has been renamed to `src`*
 
 ![Project view of test cases](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/project_view_1.png)
 
