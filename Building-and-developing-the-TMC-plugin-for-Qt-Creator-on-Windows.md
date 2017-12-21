@@ -1,4 +1,4 @@
-### Setting up your development environment
+### Setting up your development environment for Windows
 
 Please refer to the instructions for Compiling Qt and Qt Creator on Windows at
 the [Qt Creator GitHub README](https://github.com/qt-creator/qt-creator/blob/master/README.md).
@@ -51,29 +51,20 @@ Select whether you want to build the "Release" or "Debug" version of the plugin.
 After building, your `.dll` file will be located in the plugin directory under your specified `QTC_BUILD` directory 
 (for example `D:/qtcreator/qt-creator_SA/lib/qtcreator/plugins`) under the name `TestMyCode4.dll` if built as "Release"  and `TestMyCode4d.dll` if built as "Debug".
 
+*NB: For running the "Release" version of the plugin you will require a "Release" build Qt Creator SA, and for running the "Debug" version of the plugin you will require a "Debug" build Qt Creator SA. We were unable to get the "Debug" build version of Qt creator to run properly on Windows, so all our work has been done using the "Release" build.*
+
 ### Running the TMC plugin for Qt Creator on Windows using TMC-cli
 
 Prerequisites for running the TMC plugin are:
 
 1. User has the Java JRE installed and set the environment variables required for running the command `java` in PowerShell/Command Prompt.
 2. User has the executable `tmc-langs-cli` `.jar` file from the tmc-langs repository (for example, `tmc-langs-cli-0.7.7-SNAPSHOT.jar` or newer) located on their hard drive.
-3. User has the Qt Creator IDE installed/set up deployment/target IDE.
+3. User has the Qt Creator IDE installed and set up deployment/target IDE.
 
-As of writing, local TMC-testing is done using TMC-cli. We are exploring the option of handling the local testing using the Qt Creator plugin `autotest` instead of TMC-cli in future iterations.
+After building the plugin using your Qt Creator CE, you will now be able to run the project in your IDE. This will start an instance of Qt Creator SA using the TMC plugin for Qt Creator. 
 
-To include TMC-cli, please add the following line to your `qtvars.bat` file:
+As of writing, local TMC-testing is done using TMC-cli.
 
-	set TMC_CLI=<path_to_tmc_cli>/<filename_of_tmc_cli>.jar
+There is a possibility that the the local testing will be done using the Qt Creator plugin `autotest` instead of TMC-cli in a future iteration and this documentation should be updated to reflect the changes when that happens.
+
 	
-Here is an example of what your `qtvars.bat` file should now look like: 
-	
-	set PATH=C:\Qt\5.9.1\mingw53_32\bin;C:\Qt\Tools\mingw530_32\bin;D:\qtcreator\qt-creator\creator\bin;%PATH%
-	set QMAKESPEC=win32-g++
-	set QTC_BUILD=D:/qtcreator/qt-creator_SA
-	set QTC_SOURCE=D:/qtcreator/qt-creator_SA
-	set TMC_CLI=D:/tmc-langs-cli-0.7.7-SNAPSHOT.jar
-	D:/qtcreator/qt-creator/bin/qtcreator
-	
-As of writing, deployment/target environment has starting issues. To run the plugin, please copy the TestMyCode4.dll from your deployment/target
-environment plugin folder and paste it into your development environment plugin folder. Restart your development environment IDE which will now be
-running using the TMC plugin.
