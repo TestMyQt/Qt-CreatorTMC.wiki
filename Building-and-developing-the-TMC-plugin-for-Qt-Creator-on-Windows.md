@@ -51,7 +51,7 @@ Select whether you want to build the "Release" or "Debug" version of the plugin.
 After building, your `.dll` file will be located in the plugin directory under your specified `QTC_BUILD` directory 
 (for example `D:/qtcreator/qt-creator_SA/lib/qtcreator/plugins`) under the name `TestMyCode4.dll` if built as "Release"  and `TestMyCode4d.dll` if built as "Debug".
 
-*NB: For running the "Release" version of the plugin you will require a "Release" build Qt Creator SA, and for running the "Debug" version of the plugin you will require a "Debug" build Qt Creator SA. We were unable to get the "Debug" build version of Qt creator to run properly on Windows, so all our work has been done using the "Release" build.*
+*NB: For running the "Release" version of the plugin you will require a "Release" build Qt Creator SA, and for running the "Debug" version of the plugin you will require a "Debug" build Qt Creator SA. We were unable to get the "Debug" build version of Qt Creator to run properly on Windows, so all our work on Windows has been done using the "Release" build Qt Creator SA and compiling the plugin as "Release" build.*
 
 ### Running the TMC plugin for Qt Creator on Windows using TMC-cli
 
