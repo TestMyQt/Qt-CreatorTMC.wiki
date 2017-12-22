@@ -67,7 +67,7 @@ Before logging in, further options in the menu will be grayed out and the _setti
 ### Login window
 
 Logging on to the TMC server is the first and only thing you are able to do at this point.  
-You will stay logged on until you choose to log out from the _settings menu_.
+You will stay logged on until you choose to log out from the _settings menu_.  
 Your username will be stored locally, however there is no reason to log out inbetween coding sessions.
 
 ![Login window](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out_logging_in.jpg)
@@ -78,7 +78,8 @@ The _Organization_ dropdown menu will contain a list of available organizations.
 The _Current Course_ dropdown menu will contain a list of available courses. You should choose the one that you have enrolled in.  
 The _Project folder_ option is where the directory with your downloaded exercises will be located.
 The _TMC.jar location_ is where you stored your `TMC-langs-cli.jar`.  
-The TMC plugin will check for new or updated exercises in the background. The _Update interval_ option will allow you to tweak the interval to your liking.
+The TMC plugin will check for new or updated exercises in the background.  
+The _Update interval_ option will allow you to tweak the interval to your liking.
 
 ![Settings window](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out_settings_window.jpg)
 
