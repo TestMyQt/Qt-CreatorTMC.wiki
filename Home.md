@@ -8,6 +8,7 @@ ___
 ## Development and installation
 
 [Building and developing the Qt TMC plugin on Windows](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/Building-and-developing-the-TMC-plugin-for-Qt-Creator-on-Windows)
+
 [User guide: Setting up your workspace and getting started](https://github.com/TestMyQt/Qt-CreatorTMC/wiki/User-guide:-Setting-up-your-workspace-and-getting-started)
 
 ## Testing
