@@ -17,11 +17,11 @@ Store the file in a convenient place, as we will be using it later when setting 
 
 ### Linux 
 
-You can download and install Qt Creator either from qt.io or install the package using the package manager of your distribution.
+You can download and install Qt Creator either from [qt.io](https://www.qt.io/) or install the package using the package manager of your distribution.
 
 ### Windows
 
-You can download and install Qt Creator from qt.io.
+You can download and install Qt Creator from [qt.io](https://www.qt.io/).
 
 ### Getting started
 
