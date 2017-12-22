@@ -1,5 +1,7 @@
 This guide is written to help you get started using the TMC plugin for Qt Creator.
 
+## Setting up the working environment
+
 ### Prerequisites for running the TMC Qt Creator plugin are:
 
 1. User has Java Runtime installed
