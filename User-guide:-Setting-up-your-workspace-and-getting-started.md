@@ -25,7 +25,7 @@ You can download and install Qt Creator from [qt.io](https://www.qt.io/).
 
 ### Getting started
 
-All the functionality related related to the TMC plugin for Qt Creator can be found in the dropdown menu named `TestMyCode`.
+All the functionality related to the TMC plugin for Qt Creator can be found in the dropdown menu named `TestMyCode`.
 
 If you are running the plugin for the first time, you will need to enter the address to the TMC server and logging in
 using your TMC username and password using the _login menu_. All other TestMyCode menu options will remain unavailable until you do so.
