@@ -25,23 +25,25 @@ You can download and install Qt Creator from qt.io.
 
 ### Getting started
 
-All the functionality related related to the TMC plugin for Qt Creator can be found in the dropdown menu named "TestMyCode".
+All the functionality related related to the TMC plugin for Qt Creator can be found in the dropdown menu named `TestMyCode`.
 
 If you are running the plugin for the first time, you will need to enter the address to the TMC server and logging in
-using your TMC username and password. All other menu options will remain unavailable until you do so.
+using your TMC username and password using the _login menu_. All other TestMyCode menu options will remain unavailable until you do so.
 
-Once you have logged in, you will be able to enter the "Settings" menu to set up your workspace.   
+Once you have logged in, you will be able to enter the _settings menu_ to set up your workspace.   
 To set up your workspace, please select your organization and the course you are participating in.  
-Next, choose your project folder (this is where your exercises will be downloaded) and locate the `tmc-langs cli` `.jar` file on your harddrive.  
+Next, choose your project folder (this is where your exercises will be downloaded) and locate the `tmc-langs cli` `.jar` file on your hard drive.  
 If you wish to tweak the exercise update interval, feel free to do so.
 
 After setting up your workspace, you are now ready to download the exercises your course has available.
 
 Once you have downloaded and configured the exercises, you are ready to start coding!
 
-You may test your code locally at any time using the "Test project" option.  If your code passes the required local tests, you will be prompted to submit your code to be tested serverside.
+You may test your code locally at any time using the _Test project_ option.  
+If your code passes the required local tests, you will be prompted to submit your code to be tested serverside.  
+If you wish to refactor your code before submitting, you can simply press "Cancel" and submit your code manually or trough local testing at a later time.  
 
-### 
+### Getting started, but with pictures
 
 ![First time menu view](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out.jpg)
 
