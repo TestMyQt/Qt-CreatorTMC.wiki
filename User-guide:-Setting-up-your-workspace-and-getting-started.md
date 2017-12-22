@@ -23,21 +23,31 @@ You can download and install Qt Creator either from [qt.io](https://www.qt.io/) 
 
 You can download and install Qt Creator from [qt.io](https://www.qt.io/).
 
-### Getting started
+## Getting started
+
+### Overview
 
 All the functionality related to the TMC plugin for Qt Creator can be found in the dropdown menu named `TestMyCode`.
 
+### Logging in
+
 If you are running the plugin for the first time, you will need to enter the address to the TMC server and logging in
 using your TMC username and password using the _login menu_. All other TestMyCode menu options will remain unavailable until you do so.
+
+### Setting up
 
 Once you have logged in, you will be able to enter the _settings menu_ to set up your workspace.   
 To set up your workspace, please select your organization and the course you are participating in.  
 Next, choose your project folder (this is where your exercises will be downloaded) and locate the `tmc-langs cli` `.jar` file on your hard drive.  
 If you wish to tweak the exercise update interval, feel free to do so.
 
+### Downloading and configuring exercises
+
 After setting up your workspace, you are now ready to download the exercises your course has available.
 
 Once you have downloaded and configured the exercises, you are ready to start coding!
+
+### Testing and submitting exercises
 
 You may test your code locally at any time using the _Test project_ option.  
 If your code passes the required local tests, you will be prompted to submit your code to be tested serverside.  
