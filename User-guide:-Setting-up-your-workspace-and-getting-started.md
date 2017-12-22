@@ -43,24 +43,33 @@ You may test your code locally at any time using the _Test project_ option.
 If your code passes the required local tests, you will be prompted to submit your code to be tested serverside.  
 If you wish to refactor your code before submitting, you can simply press "Cancel" and submit your code manually or trough local testing at a later time.  
 
-### Getting started, but with pictures
+## Getting started, but with pictures
 
+### Menu view
 ![First time menu view](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out.jpg)
 
+### Login window
 ![Login window](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out_logging_in.jpg)
 
+### Settings window
 ![Settings window](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out_settings_window.jpg)
 
+### Download window
 ![Download window](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out_download_window.jpg)
 
+### Download pane
 ![Download pane](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out_download_pane.jpg)
 
+### Configuring downloaded projects
 ![Configure project](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out_configure_project.jpg)
 
+### Unconfigured project
 ![Unconfigured project](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out_exercise_2_unconfigured.jpg)
 
+### Configured active project
 ![Configured active project](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out_exercise_1_configured_and_active.jpg)
 
+### Tested and ready to submit
 ![Tested and ready to submit](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/starting_out_exercise_1_tested_ready_to_submit.jpg)
 
 
