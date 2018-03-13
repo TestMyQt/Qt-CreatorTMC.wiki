@@ -70,13 +70,13 @@ Your libraries should now compile under correct directories when using Windows. 
 
 **NB: `test_case_app` has been renamed to `src`*
 
-![Project view of test cases](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/project_view_1.png)
+![Project view of test cases](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/doc/images/project_view_1.png)
 
-![Project without library fully expanded](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/project_view_nolib_project_fully_collapsed.png)
+![Project without library fully expanded](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/doc/images/project_view_nolib_project_fully_collapsed.png)
 
-![Project with library fully expanded](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/project_view_lib_project_fully_collapsed.png)
+![Project with library fully expanded](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/doc/images/project_view_lib_project_fully_collapsed.png)
 
-![Showcasing structure of multiple libraries in a project](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/documentation/images/project_view_showcasing_multiple_libs.png)
+![Showcasing structure of multiple libraries in a project](https://github.com/TestMyQt/Qt-CreatorTMC/blob/master/doc/images/project_view_showcasing_multiple_libs.png)
 
 
 ***
